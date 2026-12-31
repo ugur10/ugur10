@@ -4,7 +4,13 @@
 
 I’m a founder with a background in product, sales and marketing.
 
-[![Four prints made with Poster Press — Flora, Offbeat, Swell and Form](https://raw.githubusercontent.com/ugur10/marketing-museum/main/docs/editions.jpg)](https://ugur10.github.io/marketing-museum/press/)
+[![Counter — a private deal desk for subscription sales](https://raw.githubusercontent.com/ugur10/counter/main/docs/cover.jpg)](https://counter.welcomingjaguar34.chatgpt.site)
+
+**[Try Counter →](https://counter.welcomingjaguar34.chatgpt.site)**　·　[Source](https://github.com/ugur10/counter)　·　[Sample proposal](https://github.com/ugur10/counter/blob/main/docs/proposal.pdf)
+
+A buyer has $48,000 and wants onboarding included. What can you offer at a 60% margin? Compare the terms, see when the cash arrives and send the buyer two options.
+
+---
 
 **[Poster Press →](https://ugur10.github.io/marketing-museum/press/)**　Design a launch poster and export it in three formats.
 
