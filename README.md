@@ -4,7 +4,7 @@
 
 I’m a founder with a background in product, sales and marketing.
 
-[![Counter — a private deal desk for subscription sales](https://raw.githubusercontent.com/ugur10/counter/main/docs/cover.jpg)](https://counter.welcomingjaguar34.chatgpt.site)
+[![Counter — a private deal desk for subscription sales. Open the interactive tour.](https://raw.githubusercontent.com/ugur10/counter/main/docs/cover.jpg)](https://counter.welcomingjaguar34.chatgpt.site/#tour)
 
 **[Try Counter →](https://counter.welcomingjaguar34.chatgpt.site)**　·　[Source](https://github.com/ugur10/counter)　·　[Sample proposal](https://github.com/ugur10/counter/blob/main/docs/proposal.pdf)
 
